@@ -1,0 +1,8 @@
+{
+  "name": "Stretching Exercise Chart Maker",
+  "description": "Create and customize 100% vector printable full-body stretching exercise posters for US Letter and A4 paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
