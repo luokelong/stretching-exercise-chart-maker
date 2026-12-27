@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Stretching Exercise Chart Maker
 
 Create a clean, gym-ready printable stretching poster in seconds—no design software required. **Stretching Exercise Chart Maker** lets you personalize a full-body 13-muscle-group anatomical stretch guide, filter by body area or quick routine presets, choose between a 1-page wall poster and an enlarged 2-page Upper/Lower split, add optional hold times and coaching notes, and export a 100% vector PDF sized for US Letter or A4 paper.
